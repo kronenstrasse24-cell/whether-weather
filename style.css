@@ -1,0 +1,62 @@
+/* Main page background */
+body {
+  background-color: #f5f8fa;
+}
+
+/* Page headings */
+h1.title {
+  color: #176b91;
+}
+
+/* City card headings */
+.card-header {
+  background-color: #e6f4fb;
+}
+
+/* Forecast and navigation buttons */
+.button.is-link {
+  background-color: #176b91;
+  color: white;
+}
+
+.button.is-link:hover {
+  background-color: #10516e;
+}
+
+/* Light navigation buttons */
+.button.is-link.is-light {
+  background-color: #e6f4fb;
+  color: #176b91;
+}
+
+.button.is-link.is-light:hover {
+  background-color: #cfe8f5;
+}
+
+/* Shared footer */
+.footer {
+  background-color: #e6f4fb;
+  border-top: 3px solid #f59b23;
+}
+
+/* Settings page panels */
+.settings-form .box {
+  background-color: #e6f4fb;
+  border-top: 4px solid #176b91;
+  padding: 2rem;
+  height: 100%;
+}
+
+/* Space between preference controls */
+.settings-form .field {
+  margin-bottom: 1.25rem;
+}
+
+/* Make checkboxes easier to see */
+.settings-form input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+  vertical-align: middle;
+  accent-color: #176b91;
+}
