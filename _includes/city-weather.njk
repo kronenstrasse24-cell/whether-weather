@@ -1,0 +1,59 @@
+<a href="/">Back to dashboard</a>
+
+<h1 class="title mt-5">{{ title }}</h1>
+<p class="subtitle">{{ condition }}</p>
+
+<div class="columns">
+    <div class="column is-half">
+        <section class="box">
+            <div class="columns is-vcentered">
+                <div class="column is-three-quarters">
+                    <h2 class="title is-4">Today's weather</h2>
+                    <p class="subtitle">{{ condition }}</p>
+                    <p>Maximum temperature: {{ maxTemperature }}°C</p>
+                    <p>Maximum wind speed: {{ maxWind }} km/h</p>
+                </div>
+
+                <div class="column has-text-centered">
+                    <img src="/images/{{ weatherIcon }}" alt="{{ condition }}" width="100">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="column is-half">
+        <section class="box">
+            <div class="columns is-vcentered">
+                <div class="column is-three-quarters">
+                    <h2 class="title is-4">Current hour's weather</h2>
+                    <p class="subtitle">{{ currentTime }} — {{ currentCondition }}</p>
+                    <p>Temperature: {{ currentTemperature }}°C</p>
+                    <p>Wind speed: {{ currentWind }} km/h</p>
+                </div>
+
+                <div class="column has-text-centered">
+                    <img src="/images/{{ currentIcon }}" alt="{{ currentCondition }}" width="100">
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+<section class="box">
+  <h2 class="title is-4">Seven-day forecast</h2>
+
+  <div class="columns is-multiline has-text-centered">
+
+    {# Loop through the seven-day forecast #}
+
+    {% for day in forecast %}
+      <div class="column">
+        <h3 class="title is-6">{{ day.day }}</h3>
+        <img src="/images/{{ day.icon }}"
+             alt="{{ day.condition }}" width="56">
+        <p>{{ day.condition }}</p>
+        <p>Min: {{ day.min }}°C</p>
+        <p>Max: {{ day.max }}°C</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>

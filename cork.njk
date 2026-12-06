@@ -1,113 +1,51 @@
 ---
 layout: layout.njk
 title: Cork
+condition: Rain
+maxTemperature: 9
+maxWind: 28
+weatherIcon: rain.png
+currentTime: "13:00"
+currentCondition: Rain
+currentTemperature: 8
+currentWind: 24
+currentIcon: rain.png
+forecast:
+  - day: Today
+    condition: Rainy
+    icon: rain.png
+    min: 5
+    max: 9
+  - day: Saturday
+    condition: Cloudy
+    icon: cloud.png
+    min: 4
+    max: 8
+  - day: Sunday
+    condition: Heavy rain
+    icon: rain.png
+    min: 6
+    max: 10
+  - day: Monday
+    condition: Cloudy
+    icon: cloud.png
+    min: 3
+    max: 7
+  - day: Tuesday
+    condition: Light rain
+    icon: rain.png
+    min: 5
+    max: 9
+  - day: Wednesday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 4
+    max: 11
+  - day: Thursday
+    condition: Rainy
+    icon: rain.png
+    min: 6
+    max: 10
 ---
 
-      <a href="/">Back to dashboard</a>
-
-      <h1 class="title mt-5">Cork</h1>
-      <p class="subtitle">Cloudy</p>
-
-    <div class="columns">
-  <div class="column is-half">
-    <section class="box">
-      <div class="columns is-vcentered">
-        <div class="column is-three-quarters">
-          <h2 class="title is-4">Today's weather</h2>
-          <p class="subtitle">Cloudy</p>
-          <p>Maximum temperature: 9°C</p>
-          <p>Maximum wind speed: 28 km/h</p>
-        </div>
-
-        <div class="column has-text-centered">
-          <img src="/images/clouds_flaticon.png"
-               alt="Cloudy" width="100">
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <div class="column is-half">
-    <section class="box">
-      <div class="columns is-vcentered">
-        <div class="column is-three-quarters">
-          <h2 class="title is-4">Current hour's weather</h2>
-          <p class="subtitle">13:00 — Cloudy</p>
-          <p>Temperature: 9°C</p>
-          <p>Wind speed: 28 km/h</p>
-        </div>
-
-        <div class="column has-text-centered">
-          <img src="/images/clouds_flaticon.png"
-               alt="Cloudy" width="100">
-        </div>
-      </div>
-    </section>
-  </div>
-</div>
-      <section class="box">
-  <h2 class="title is-4">Seven-day forecast</h2>
-  <p class="mb-4">Sample weather data</p>
-
-<div class="columns is-multiline has-text-centered">
-
-  <div class="column">
-    <h3 class="title is-6">Today</h3>
-    <img src="/images/rain.png" alt="Rainy" width="56">
-    <p>Rainy</p>
-    <p>Min: 5°C</p>
-    <p>Max: 9°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Saturday</h3>
-    <img src="/images/cloud.png" alt="Cloudy" width="56">
-    <p>Cloudy</p>
-    <p>Min: 4°C</p>
-    <p>Max: 8°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Sunday</h3>
-    <img src="/images/rain.png" alt="Heavy rain" width="56">
-    <p>Heavy rain</p>
-    <p>Min: 6°C</p>
-    <p>Max: 10°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Monday</h3>
-    <img src="/images/cloud.png" alt="Cloudy" width="56">
-    <p>Cloudy</p>
-    <p>Min: 3°C</p>
-    <p>Max: 7°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Tuesday</h3>
-    <img src="/images/rain.png" alt="Light rain" width="56">
-    <p>Light rain</p>
-    <p>Min: 5°C</p>
-    <p>Max: 9°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Wednesday</h3>
-    <img src="/images/sunny_Cloud.png"
-         alt="Partly cloudy" width="56">
-    <p>Partly cloudy</p>
-    <p>Min: 4°C</p>
-    <p>Max: 11°C</p>
-  </div>
-
-  <div class="column">
-    <h3 class="title is-6">Thursday</h3>
-    <img src="/images/rain.png" alt="Rainy" width="56">
-    <p>Rainy</p>
-    <p>Min: 6°C</p>
-    <p>Max: 10°C</p>
-  </div>
-
-</div>
-</section>
-
+{% include "city-weather.njk" %}
