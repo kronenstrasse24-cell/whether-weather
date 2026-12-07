@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: London
+condition: Rain
+maxTemperature: 8
+maxWind: 22
+weatherIcon: rain.png
+currentTime: "13:00"
+currentCondition: Light rain
+currentTemperature: 7
+currentWind: 19
+currentIcon: rain.png
+forecast:
+  - day: Today
+    condition: Rainy
+    icon: rain.png
+    min: 4
+    max: 8
+  - day: Saturday
+    condition: Cloudy
+    icon: cloud.png
+    min: 3
+    max: 7
+  - day: Sunday
+    condition: Light rain
+    icon: rain.png
+    min: 5
+    max: 9
+  - day: Monday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 2
+    max: 8
+  - day: Tuesday
+    condition: Cloudy
+    icon: cloud.png
+    min: 4
+    max: 10
+  - day: Wednesday
+    condition: Rainy
+    icon: rain.png
+    min: 5
+    max: 9
+  - day: Thursday
+    condition: Sunny
+    icon: sun.png
+    min: 3
+    max: 8
+---
+
+{% include "city-weather.njk" %}

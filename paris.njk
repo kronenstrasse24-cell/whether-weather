@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: Paris
+condition: Cloudy
+maxTemperature: 10
+maxWind: 14
+weatherIcon: clouds_flaticon.png
+currentTime: "13:00"
+currentCondition: Cloudy
+currentTemperature: 9
+currentWind: 11
+currentIcon: clouds_flaticon.png
+forecast:
+  - day: Today
+    condition: Cloudy
+    icon: cloud.png
+    min: 5
+    max: 10
+  - day: Saturday
+    condition: Light rain
+    icon: rain.png
+    min: 6
+    max: 11
+  - day: Sunday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 4
+    max: 9
+  - day: Monday
+    condition: Sunny
+    icon: sun.png
+    min: 3
+    max: 10
+  - day: Tuesday
+    condition: Rainy
+    icon: rain.png
+    min: 5
+    max: 8
+  - day: Wednesday
+    condition: Cloudy
+    icon: cloud.png
+    min: 4
+    max: 9
+  - day: Thursday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 6
+    max: 12
+---
+
+{% include "city-weather.njk" %}

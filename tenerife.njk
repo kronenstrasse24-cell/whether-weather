@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: Tenerife
+condition: Sunny
+maxTemperature: 24
+maxWind: 18
+weatherIcon: sun_flaticon.png
+currentTime: "13:00"
+currentCondition: Sunny
+currentTemperature: 23
+currentWind: 15
+currentIcon: sun_flaticon.png
+forecast:
+  - day: Today
+    condition: Sunny
+    icon: sun.png
+    min: 18
+    max: 24
+  - day: Saturday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 17
+    max: 23
+  - day: Sunday
+    condition: Sunny
+    icon: sun.png
+    min: 18
+    max: 25
+  - day: Monday
+    condition: Cloudy
+    icon: cloud.png
+    min: 17
+    max: 22
+  - day: Tuesday
+    condition: Light rain
+    icon: rain.png
+    min: 16
+    max: 21
+  - day: Wednesday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: 17
+    max: 23
+  - day: Thursday
+    condition: Sunny
+    icon: sun.png
+    min: 18
+    max: 24
+---
+
+{% include "city-weather.njk" %}

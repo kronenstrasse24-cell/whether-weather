@@ -1,0 +1,51 @@
+---
+layout: layout.njk
+title: Zagreb
+condition: Snow
+maxTemperature: 1
+maxWind: 12
+weatherIcon: Snow.png
+currentTime: "13:00"
+currentCondition: Snow
+currentTemperature: 0
+currentWind: 10
+currentIcon: Snow.png
+forecast:
+  - day: Today
+    condition: Snow
+    icon: Snow.png
+    min: -3
+    max: 1
+  - day: Saturday
+    condition: Cloudy
+    icon: cloud.png
+    min: -2
+    max: 3
+  - day: Sunday
+    condition: Snow
+    icon: Snow.png
+    min: -4
+    max: 0
+  - day: Monday
+    condition: Partly cloudy
+    icon: sunny_Cloud.png
+    min: -3
+    max: 2
+  - day: Tuesday
+    condition: Cloudy
+    icon: cloud.png
+    min: -1
+    max: 4
+  - day: Wednesday
+    condition: Rainy
+    icon: rain.png
+    min: 2
+    max: 6
+  - day: Thursday
+    condition: Sunny
+    icon: sun.png
+    min: -2
+    max: 3
+---
+
+{% include "city-weather.njk" %}
