@@ -105,3 +105,7 @@ https://github.com/kronenstrasse24-cell/whether-weather
 - Clouds colour icon [Flaticon] (https://www.flaticon.com/free-icon/cloud_6227388)
 - Satellite screenshot: [Zoom Earth](https://zoom.earth/maps/satellite/#view=52.7,15.9,3.79z).
 - Logo: provided by lecturer
+
+## Live website
+
+https://project-whether-weather.netlify.app
